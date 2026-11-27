@@ -75,7 +75,7 @@ def get_pie_chart(entered_site):
     if entered_site == 'All Sites':
         filtered_df=spacex_df
         #filtered_df = spacex_df[spacex_df['class']==1]
-        fig = px.pie(filtered_df, names='class',
+        fig = px.pie(filtered_df, values='class', names='Launch Site',
         title='Total success launches by all sites')
     
     else: 
